@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namma Ooru Jigarthanda | Madurai-style, cold and creamy</title>
+<meta name="description" content="Madurai-style jigarthanda drinks and desserts. Browse the menu, pick a size and order on WhatsApp.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#home" class="brand"><img src="images/logo.png" alt="" width="40" height="40"><span>Namma Ooru Jigarthanda</span></a>
+  <nav>
+    <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit</a>
+    <button id="cartBtn" class="cart-btn" aria-label="Open order">Order <b id="cartCount">0</b></button>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Cold, creamy, Madurai-style.</h1>
+      <p>Chilled milk, badam pisin, nannari and a scoop of ice cream. New flavours are gentle accents; the classic base stays the star.</p>
+      <div class="hero-cta"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="#visit">Find us</a></div>
+      <p class="sizes">Mini 150 ml, Medium 250 ml, Large 400 ml</p>
+    </div>
+    <img class="hero-img" src="images/collage.jpg" alt="Jigarthanda glasses and desserts from our menu">
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Menu</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-cat="drinks" role="tab">Drinks</button>
+      <button class="tab" data-cat="desserts" role="tab">Desserts</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="note" id="catNote"></p>
+    <div class="grid" id="grid"></div>
+    <p class="disclaimer">No added sugar does not mean sugar-free. Milk contains natural lactose. This item is not a diabetes treatment or medical diet product.</p>
+  </section>
+
+  <section id="story" class="story">
+    <h2>Keep the original character</h2>
+    <div class="story-grid">
+      <div><h3>Base first</h3><p>Milk, badam pisin, nannari and the familiar ice-cream finish stay the dominant taste.</p></div>
+      <div><h3>Flavour as an accent</h3><p>Chocolate, caramel, rose, mango and biscuit come as a measured drizzle, swirl or topping, never a replacement base.</p></div>
+      <div><h3>Sweet, but balanced</h3><p>We reduce syrup when toppings are sweet and keep the badam pisin noticeable in every glass.</p></div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <h2>Visit us</h2>
+    <p id="visitInfo">Address: add your shop address<br>Hours: add your timings<br>Phone: add your number</p>
+    <a class="btn" id="waLink" href="#">Order on WhatsApp</a>
+  </section>
+</main>
+
+<footer>Namma Ooru Jigarthanda &middot; Madurai-style, cold and creamy</footer>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head"><h2>Your order</h2><button id="closeCart" aria-label="Close order">Close</button></div>
+  <ul id="cartList"></ul>
+  <p id="cartEmpty">Nothing yet. Pick a size and tap Add on any item.</p>
+  <div class="drawer-foot"><p>Total <b id="cartTotal">₹0</b></p><button class="btn" id="sendWA">Send order on WhatsApp</button><button class="link" id="clearCart">Clear order</button></div>
+</aside>
+<div id="scrim" class="scrim"></div>
+<script src="script.js"></script>
+</body>
+</html>
